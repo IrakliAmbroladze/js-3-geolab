@@ -21,3 +21,17 @@ function printGrades() {
 
 removeFailingGrades();
 printGrades();
+
+const guests = ["Anna", "", "George", "", "Saba", "Nick", ""];
+
+function cleanList(list) {
+  const newList = [];
+  for (let item of list) {
+    if (item) {
+      newList.push(item);
+    }
+  }
+  console.log(newList);
+}
+
+cleanList(guests);
